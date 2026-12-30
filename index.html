@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikhil Ranjan Kumar | Full Stack Developer Portfolio | MERN Stack</title>
+<meta name="description" content="Nikhil Ranjan Kumar's portfolio: full-stack developer building MERN applications, backend systems and RAG/GenAI projects.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Nikhil Ranjan Kumar">
+<link rel="canonical" href="https://YOUR-DOMAIN.vercel.app/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nikhil Ranjan Kumar | MERN Stack & GenAI Developer Portfolio">
+<meta property="og:description" content="CS undergrad in Bhopal building full-stack apps with the MERN stack and RAG/GenAI pipelines.">
+<meta property="og:url" content="https://YOUR-DOMAIN.vercel.app/">
+<meta property="og:site_name" content="Nikhil Ranjan Kumar Portfolio">
+<meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nikhil Ranjan Kumar, MERN stack and GenAI developer">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nikhil Ranjan Kumar | MERN Stack & GenAI Developer Portfolio">
+<meta name="twitter:description" content="CS undergrad in Bhopal building full-stack apps with the MERN stack and RAG/GenAI pipelines.">
+<meta name="twitter:image" content="https://YOUR-DOMAIN.vercel.app/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="Nikhil Ranjan Kumar, MERN stack and GenAI developer">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nikhil Ranjan Kumar",
+  "url": "https://YOUR-DOMAIN.vercel.app/",
+  "jobTitle": "Computer Science & Engineering Student",
+  "description": "CS undergrad in Bhopal building full-stack apps with the MERN stack and RAG/GenAI pipelines.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bhopal", "addressCountry": "IN" },
+  "knowsAbout": ["MERN stack development", "React", "Node.js", "Express", "MongoDB", "RAG pipelines", "Generative AI", "Gemini API", "Three.js"],
+  "sameAs": [
+    "https://github.com/Nikhilranjan141",
+    "https://www.linkedin.com/in/nikhil-ranjan-kumar-b5b6b9321",
+    "https://leetcode.com/u/Nikhilranjandev/",
+    "https://www.geeksforgeeks.org/profile/nikhilranjan141"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Nikhil Ranjan Kumar Portfolio",
+  "url": "https://YOUR-DOMAIN.vercel.app/"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is Nikhil Ranjan Kumar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Computer Science & Engineering undergrad (class of 2027) based in Bhopal, India, building full-stack apps with the MERN stack and, lately, RAG/GenAI pipelines."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What technologies does he use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C++, JavaScript and SQL; React, HTML5, CSS3 and Tailwind CSS; Node.js, Express, REST APIs, Microservices and Socket.IO; MongoDB, MySQL and Redis; Vercel, Render, Git, GitHub and Postman."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What projects has he built?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DISHAA, Adarsh Gram, SecureFin, Lawyer Times, FlowLimiter, APIVigil, Resume Builder, ReachInbox, AI Co-Pilot, RakshakX, Virtual Assistant, GitHub Profile App, Quiz App, Flappy Bird and QR Code Generator."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is he open to internships or collaborations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — the fastest way to reach him is email via the contact form below."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is he a full-stack developer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — React on the frontend and Node.js, Express and MongoDB on the backend, as used in FlowLimiter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does he specialize in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Full-stack MERN applications and backend systems, combined with GenAI features such as RAG pipelines."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://cdn.simpleicons.org">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js" defer></script>
+<script src="config.js" defer></script>
+<script src="script.js" defer></script>
+<meta name="theme-color" content="#FBEFDF">
+</head>
+<body>
+
+<!-- If JS is blocked or fails entirely, this is what's left — real
+     content, not a blank screen. Everything below is also the fallback
+     for the render*() functions in script.js: the HTML already holds the
+     correct static text, and JS enhances it rather than being the only
+     thing that writes it. -->
+<noscript>
+  <style>.loader, .ambient, .cursor-ring, .cursor-dot, #back-to-top, .nav-toggle, .carousel-controls, .carousel-progress { display: none !important; } .site-nav { display: block !important; position: static !important; }</style>
+</noscript>
+
+<a class="skip-link" href="#top">Skip to content</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <span class="loader-mark">N.</span>
+</div>
+
+<div class="ambient" aria-hidden="true"><i class="orb orb-a"></i><i class="orb orb-b"></i></div>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#top" class="brand" aria-label="Nikhil Ranjan Kumar — back to top">
+      <span class="mark" id="logo-mark">NK</span>
+      <span class="brand-name">Nikhil Ranjan Kumar</span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul id="nav-list">
+        <li><a href="#hero" data-nav>Home</a></li>
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#work" data-nav>Projects</a></li>
+        <li><a href="#skills" data-nav>Skills</a></li>
+        <li><a href="#experience" data-nav>Experience</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+        <li class="nav-resume-item"><a href="./resume.pdf" class="nav-resume" download>Resume</a></li>
+      </ul>
+      <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+    </nav>
+
+    <div class="header-actions">
+      <a href="./resume.pdf" class="btn btn-primary btn-sm magnetic header-resume" id="header-resume" download data-tooltip="Download résumé">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg><span class="link-label">Resume</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Scroll progress ring, doubles as the back-to-top control.
+     Appears once you've scrolled past the hero. -->
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg id="progress-ring" viewBox="0 0 40 40" width="40" height="40">
+    <circle class="ring-track" cx="20" cy="20" r="17"></circle>
+    <circle class="ring-fill" id="ring-fill" cx="20" cy="20" r="17"></circle>
+  </svg>
+  <span class="back-to-top-arrow">↑</span>
+</button>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="hero-copy">
+      
+      <p class="hero-kicker reveal-word"><span>Software Developer</span><i aria-hidden="true"></i></p>
+      <h1 class="hero-name"><span class="hero-heading-prefix">Hi, I'm </span><span id="hero-name" data-fallback="Nikhil Ranjan Kumar">Nikhil Ranjan Kumar</span></h1>
+      <p class="hero-role reveal-word" id="hero-role">MERN Developer <span aria-hidden="true">·</span> GenAI Enthusiast <span aria-hidden="true">·</span> CS Student</p>
+      <p class="hero-intro reveal-word" id="hero-intro">I build scalable web applications, explore GenAI and real-world AI solutions, and love turning ideas into useful products.</p>
+
+      <div class="hero-actions reveal-word">
+        <a href="#work" class="btn btn-primary hero-cta magnetic"><span class="link-label">See what I've built</span></a>
+        <a href="#contact" class="btn btn-outline magnetic"><span class="link-label">Contact me</span></a>
+      </div>
+
+      <div class="hero-socials reveal-word" id="hero-socials">
+        <a href="https://github.com/Nikhilranjan141" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tooltip="View GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+        <a href="https://www.linkedin.com/in/nikhil-ranjan-kumar-b5b6b9321" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tooltip="Connect on LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        <a href="https://leetcode.com/u/Nikhilranjandev/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" data-tooltip="View LeetCode profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></a>
+        <a href="https://www.geeksforgeeks.org/profile/nikhilranjan141" target="_blank" rel="noopener noreferrer" aria-label="GeeksforGeeks" data-tooltip="View GeeksforGeeks profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8a5 5 0 1 0 0 8c1.5 0 2-1.5 2-4H4"></path><path d="M14 8a5 5 0 1 1 0 8c-1.5 0-2-1.5-2-4h8"></path></svg></a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-art-inner">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <img class="hero-person" src="assets/portrait-cutout.webp" width="1160" height="1024" alt="Portrait of Nikhil Ranjan Kumar" fetchpriority="high" decoding="async">
+        <p class="hero-note" aria-hidden="true"><span>Shipping things</span><span>that actually</span><span>work</span></p>
+        <svg class="hero-arrow" viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M56 3 C 50 20, 30 31, 7 27"></path><path d="M15 19 L6 27 L17 33"></path></svg>
+      </div>
+    </div>
+
+    <ul class="hero-stats" id="hero-stats" aria-label="Portfolio at a glance">
+      <li class="stat"><strong class="stat-num" data-count="15">15</strong><span class="stat-label">Projects built</span></li>
+      <li class="stat"><strong class="stat-num" data-count="10">10</strong><span class="stat-label">Hackathons</span></li>
+      <li class="stat"><strong class="stat-num" data-count="1">1</strong><span class="stat-label">Case studies</span></li>
+    </ul>
+  </section>
+
+
+  <section class="home-overview" id="home-overview" aria-label="Portfolio overview">
+    <div class="overview-top">
+      <article class="overview-about">
+        <div class="overview-heading-row">
+          <h2 class="overview-heading">About Me</h2>
+          <a class="overview-view-link" href="#about">Read more <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="overview-about-copy">I'm a Computer Science and Engineering (Data Science) student at Oriental Institute of Science and Technology, Bhopal. I build full-stack MERN applications and GenAI features, and enjoy solving problems with code.</p>
+        <ul class="overview-facts">
+          <li><span class="overview-fact-icon" aria-hidden="true">⌖</span>Bhopal, India</li>
+          <li><span class="overview-fact-icon" aria-hidden="true">⌂</span>Computer Science &amp; Engineering · Class of 2027</li>
+          <li><span class="overview-fact-icon" aria-hidden="true">&lt;/&gt;</span>MERN · GenAI · DSA · Microservices</li>
+        </ul>
+      </article>
+
+      <div class="overview-featured">
+        <div class="overview-heading-row">
+          <h2 class="overview-heading">Featured Projects</h2>
+          <a class="overview-view-link" href="#work">View all projects <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="overview-carousel" id="overview-carousel">
+          <div class="overview-project-grid" id="overview-project-grid" tabindex="0" role="region" aria-label="Featured projects — scroll horizontally">
+            <a class="overview-project-card overview-project-dark" href="projects/apivigil.html">
+              <span class="overview-project-top"><span class="overview-project-mark">A</span><strong>ApiVigil</strong><span class="overview-project-arrow">↗</span></span>
+              <span class="overview-project-desc">AI-powered API observability platform with ML-based anomaly detection and a RAG pipeline for root-cause analysis.</span>
+              <span class="overview-project-tags"><span>RAG</span><span>Pinecone</span><span>Scikit-learn</span></span>
+            </a>
+            <a class="overview-project-card overview-project-warm" href="#work">
+              <span class="overview-project-top"><span class="overview-project-mark">F</span><strong>FlowLimiter</strong><span class="overview-project-arrow">↗</span></span>
+              <span class="overview-project-desc">API rate limiting and traffic control system built on the MERN stack with Redis-backed atomic enforcement.</span>
+              <span class="overview-project-tags"><span>React</span><span>Node.js</span><span>Express</span></span>
+            </a>
+          </div>
+          <div class="overview-carousel-footer" id="overview-carousel-footer" hidden>
+            <div class="overview-carousel-progress" role="progressbar" aria-label="Featured project carousel position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span class="overview-carousel-progress-fill" id="overview-carousel-progress-fill"></span>
+            </div>
+            <div class="overview-carousel-controls">
+              <button type="button" class="overview-carousel-arrow" id="overview-project-prev" aria-label="Previous featured project" disabled>←</button>
+              <div class="overview-carousel-dots" id="overview-project-dots" role="tablist" aria-label="Featured project pages"></div>
+              <button type="button" class="overview-carousel-arrow" id="overview-project-next" aria-label="Next featured project">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overview-bottom">
+      <section class="overview-stack" aria-labelledby="overview-stack-heading">
+        <div class="overview-heading-row">
+          <h2 class="overview-heading" id="overview-stack-heading">Tech Stack</h2>
+          <a class="overview-view-link" href="#skills">All skills <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="overview-skill-grid" id="overview-skill-grid">
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="" width="25" height="25" loading="lazy" decoding="async"><span>React</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Node.js</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="" width="25" height="25" loading="lazy" decoding="async"><span>MongoDB</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/express/1F3A2A" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Express</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Java</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" width="25" height="25" loading="lazy" decoding="async"><span>JavaScript</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/vite/646CFF" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Vite</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Tailwind</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/threedotjs/1F3A2A" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Three.js</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Gemini</span></span>
+          <span class="overview-skill-tile"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="25" height="25" loading="lazy" decoding="async"><span>Git</span></span>
+          <a class="overview-skill-tile overview-skill-more" href="#skills"><strong>＋</strong><span>More</span></a>
+        </div>
+      </section>
+
+      <section class="overview-experience" aria-labelledby="overview-experience-heading">
+        <div class="overview-heading-row">
+          <h2 class="overview-heading" id="overview-experience-heading">Experience &amp; Education</h2>
+          <a class="overview-view-link" href="#experience">Details <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="overview-timeline">
+          <div class="overview-timeline-item">
+            <span class="overview-timeline-icon" aria-hidden="true">⌘</span>
+            <div><strong>Project-led Engineering</strong><p>Building full-stack products, rate limiting systems, and AI-powered API observability.</p></div>
+            <span class="overview-timeline-dot" aria-hidden="true"></span>
+          </div>
+          <div class="overview-timeline-item">
+            <span class="overview-timeline-icon" aria-hidden="true">⌂</span>
+            <div><strong>B.Tech · CSE (Data Science)</strong><p>Oriental Institute of Science and Technology, Bhopal · Class of 2027</p></div>
+            <span class="overview-timeline-dot" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="overview-highlights" aria-labelledby="overview-highlights-heading">
+        <h2 class="overview-heading" id="overview-highlights-heading">At a Glance</h2>
+        <div class="overview-highlight-list" id="overview-highlight-list">
+          <div class="overview-highlight"><span class="overview-highlight-icon" aria-hidden="true">▣</span><div><strong data-overview-count="projects">15</strong><span>Projects built</span></div></div>
+          <div class="overview-highlight"><span class="overview-highlight-icon" aria-hidden="true">↗</span><div><strong data-overview-count="live">10</strong><span>Hackathons</span></div></div>
+          <div class="overview-highlight"><span class="overview-highlight-icon" aria-hidden="true">⌘</span><div><strong data-overview-count="cases">1</strong><span>Case studies</span></div></div>
+        </div>
+      </section>
+    </div>
+
+    <a class="overview-cta" href="#contact">
+      <svg class="overview-cta-art" viewBox="0 0 520 180" preserveAspectRatio="xMinYMax slice" aria-hidden="true">
+        <circle cx="150" cy="115" r="45" fill="#E5A36E"></circle>
+        <path d="M0 180V112l82-68 60 47 69-35 92 124Z" fill="#426B4D"></path>
+        <path d="M0 180v-42l74-42 57 36 67-28 82 76Z" fill="#31543E"></path>
+        <g fill="#1B3527"><path d="m12 180 15-53 15 53Z"></path><path d="m43 180 20-74 20 74Z"></path><path d="m82 180 13-42 13 42Z"></path></g>
+      </svg>
+      <span class="overview-cta-copy"><strong>Let's Build Something Impactful Together</strong><span>Open to internships, full-time opportunities, and collaborations.</span></span>
+      <span class="overview-cta-button"><span aria-hidden="true">✉</span> Get in Touch <span aria-hidden="true">↗</span></span>
+    </a>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="about-grid">
+      <div class="about-intro">
+        <h2 class="section-heading">How I got here</h2>
+        <ul class="about-facts">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg><span id="location-tag">Bhopal, India</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"></path><path d="M6 12v5c3 2 9 2 12 0v-5"></path></svg><span>CSE (Data Science) undergrad, class of 2027</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg><span>MERN stack · RAG / GenAI</span></li>
+        </ul>
+        <p class="about-more"><a href="about.html" class="u-line">More on my skills &amp; specialization →</a></p>
+      </div>
+
+      <div class="journey" id="journey">
+        <div class="journey-rail" aria-hidden="true"><div class="journey-rail-fill" id="journey-rail-fill"></div></div>
+
+        <div class="journey-step">
+          <span class="journey-node"></span>
+          <p class="journey-index">01</p>
+          <h3 class="journey-title">Foundations</h3>
+          <p class="journey-body">I am pursuing B.Tech in Computer Science and Engineering (Data Science) at OIST Bhopal with a CGPA of <span class="key-phrase">8.63/10</span>, after schooling in Lakhisarai, Bihar.</p>
+        </div>
+
+        <div class="journey-step">
+          <span class="journey-node"></span>
+          <p class="journey-index">02</p>
+          <h3 class="journey-title">Building Systems</h3>
+          <p class="journey-body">FlowLimiter reached <span class="key-phrase">6600+ requests per second</span> with 21 ms p99 latency. APIVigil brings anomaly detection and a RAG pipeline to API monitoring.</p>
+        </div>
+
+        <div class="journey-step">
+          <span class="journey-node"></span>
+          <p class="journey-index">03</p>
+          <h3 class="journey-title">Competing & Learning</h3>
+          <p class="journey-body">Finalist in the Prayatna 26-hour national hackathon, <span class="key-phrase">Top 5 on the GeeksforGeeks college leaderboard</span> with 3000+ points, 10+ hackathons and ideathons, Generative AI and AIML virtual internships powered by Google, and Best Performer in the college G.I. Program.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="work-head">
+      <h2 class="section-heading">Things I've built</h2>
+      <div class="carousel-controls" id="carousel-controls" hidden>
+        <button type="button" class="arrow-btn" id="carousel-prev" aria-label="Previous projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+        <button type="button" class="arrow-btn" id="carousel-next" aria-label="Next projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+      </div>
+    </div>
+
+    <div class="carousel" id="carousel">
+      <div class="projects" id="projects-list" tabindex="0" role="region" aria-label="Projects — scroll horizontally">
+<!-- GENERATED:projects:start -->
+        <article class="project-card" data-theme="dark" data-art="0" data-project-index="0">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">D</span>
+              <h3>DISHAA</h3>
+              <span class="project-links"><a href="https://sih-pm-internship-hackathon.vercel.app" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Live</a><a href="https://github.com/Nikhilranjan141/sih_PM_internship_Hackathon" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">PM internship portal</p>
+            <p class="project-desc">A hackathon frontend for browsing PM internship opportunities, with a floating chatbot.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="React Router">React Router</li><li style="--i:2" data-tag="Vite">Vite</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: DISHAA" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="1" data-project-index="1">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">A</span>
+              <h3>Adarsh Gram</h3>
+              <span class="project-links"><a href="https://smart-village-one.vercel.app" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Live</a><a href="https://github.com/Nikhilranjan141/Smart-village" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">SIH village monitoring</p>
+            <p class="project-desc">A village development monitoring dashboard with maps, charts and gap analysis.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="Leaflet">Leaflet</li><li style="--i:2" data-tag="Chart.js">Chart.js</li><li style="--i:3" data-tag="i18next">i18next</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: Adarsh Gram" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="2" data-project-index="2">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">S</span>
+              <h3>SecureFin</h3>
+              <span class="project-links"><a href="https://ai-fraude-h.vercel.app" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Live</a><a href="https://github.com/Nikhilranjan141/ai_fraude_h" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">fraud detection</p>
+            <p class="project-desc">A fintech fraud detection dashboard with a transaction alert feed, detection rules, suspicious users and analytics.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="Tailwind CSS">Tailwind CSS</li><li style="--i:2" data-tag="Express">Express</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: SecureFin" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="dark" data-art="0" data-project-index="3">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">L</span>
+              <h3>Lawyer Times</h3>
+              <span class="project-links"><a href="https://lawyer-times-frontend.onrender.com" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Live</a><a href="https://github.com/Nikhilranjan141/Lawyer-times" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">legal news</p>
+            <p class="project-desc">A legal news platform with articles, court-wise sections and news gathered from feeds.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="Node.js">Node.js</li><li style="--i:2" data-tag="Express">Express</li><li style="--i:3" data-tag="MongoDB">MongoDB</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: Lawyer Times" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="1" data-project-index="4">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">F</span>
+              <h3>FlowLimiter</h3>
+              <span class="project-links"><a href="https://github.com/Nikhilranjan141/flowLimiter" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">API rate limiting</p>
+            <p class="project-desc">Full-stack MERN rate limiting system with three algorithms, Redis-backed atomic enforcement and a React admin dashboard.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="Node.js">Node.js</li><li style="--i:2" data-tag="Express">Express</li><li style="--i:3" data-tag="Redis">Redis</li><li style="--i:4" data-tag="MongoDB">MongoDB</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: FlowLimiter" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="2" data-project-index="5">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">A</span>
+              <h3>ApiVigil</h3>
+              <span class="project-links"><a href="projects/apivigil.html" data-stop="" class="u-line">Details</a><a href="https://github.com/Nikhilranjan141" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">AI observability</p>
+            <p class="project-desc">AI-powered API observability platform with ML-based anomaly detection and a RAG pipeline for root-cause analysis.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="RAG">RAG</li><li style="--i:1" data-tag="Pinecone">Pinecone</li><li style="--i:2" data-tag="Scikit-learn">Scikit-learn</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: ApiVigil" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="dark" data-art="0" data-project-index="6">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">R</span>
+              <h3>Resume Builder</h3>
+              <span class="project-links"><a href="https://github.com/Nikhilranjan141/Resume-Builder" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">MERN + AI</p>
+            <p class="project-desc">A resume builder with multiple templates, live preview and AI-assisted content through an OpenAI-compatible API.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="Redux Toolkit">Redux Toolkit</li><li style="--i:2" data-tag="Express">Express</li><li style="--i:3" data-tag="MongoDB">MongoDB</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: Resume Builder" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="1" data-project-index="7">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">R</span>
+              <h3>ReachInbox</h3>
+              <span class="project-links"><a href="https://reachinbox-1bg2.onrender.com" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Live</a><a href="https://github.com/Nikhilranjan141/ReachInbox" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">email scheduler</p>
+            <p class="project-desc">An email scheduling platform with a React dashboard, CSV upload, BullMQ and Redis job queues and rate limiting.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="TypeScript">TypeScript</li><li style="--i:2" data-tag="Express">Express</li><li style="--i:3" data-tag="PostgreSQL">PostgreSQL</li><li style="--i:4" data-tag="Redis">Redis</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: ReachInbox" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="2" data-project-index="8">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">A</span>
+              <h3>AI Co-Pilot</h3>
+              <span class="project-links"><a href="https://ai-copilot-lilac.vercel.app" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Live</a><a href="https://github.com/Nikhilranjan141/AI_copilot" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">governance assistant</p>
+            <p class="project-desc">An AI assistant for public administration work: document summaries, meetings, complaints, schedules and speeches.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="Node.js">Node.js</li><li style="--i:2" data-tag="Express">Express</li><li style="--i:3" data-tag="MongoDB">MongoDB</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: AI Co-Pilot" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="dark" data-art="0" data-project-index="9">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">R</span>
+              <h3>RakshakX</h3>
+              <span class="project-links"><a href="https://rakshak-x.vercel.app" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Live</a><a href="https://github.com/Nikhilranjan141/RakshakX" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">fraud detection prototype</p>
+            <p class="project-desc">A fraud intelligence console with a transaction simulator, risk gauge and community dashboard, built in React.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="JavaScript">JavaScript</li><li style="--i:2" data-tag="Vite">Vite</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: RakshakX" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="1" data-project-index="10">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">V</span>
+              <h3>Virtual Assistant</h3>
+              <span class="project-links"><a href="https://github.com/Nikhilranjan141/Virtual_Assistant" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">voice assistant</p>
+            <p class="project-desc">Shipra, a browser voice assistant that listens to commands, replies aloud and opens websites.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="JavaScript">JavaScript</li><li style="--i:1" data-tag="HTML5">HTML5</li><li style="--i:2" data-tag="CSS3">CSS3</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: Virtual Assistant" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="2" data-project-index="11">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">G</span>
+              <h3>GitHub Profile App</h3>
+              <span class="project-links"><a href="https://github.com/Nikhilranjan141/Github_App" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">API app</p>
+            <p class="project-desc">Search a GitHub username and see the profile and its repositories.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="JavaScript">JavaScript</li><li style="--i:1" data-tag="HTML5">HTML5</li><li style="--i:2" data-tag="CSS3">CSS3</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: GitHub Profile App" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="dark" data-art="0" data-project-index="12">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">Q</span>
+              <h3>Quiz App</h3>
+              <span class="project-links"><a href="https://github.com/Nikhilranjan141/Quiz_App" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">React app</p>
+            <p class="project-desc">An interactive quiz application built with React.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="React">React</li><li style="--i:1" data-tag="Vite">Vite</li><li style="--i:2" data-tag="CSS3">CSS3</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: Quiz App" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="1" data-project-index="13">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">F</span>
+              <h3>Flappy Bird</h3>
+              <span class="project-links"><a href="https://github.com/Nikhilranjan141/Flappy_Bird_Game" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">browser game</p>
+            <p class="project-desc">A Flappy Bird style game that runs in the browser.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="JavaScript">JavaScript</li><li style="--i:1" data-tag="HTML5">HTML5</li><li style="--i:2" data-tag="CSS3">CSS3</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: Flappy Bird" data-stop="">Quick view →</button>
+          </div>
+        </article>
+        <article class="project-card" data-theme="light" data-art="2" data-project-index="14">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 130" preserveAspectRatio="xMaxYMax slice"><path class="hill hill-1" d="M0 130 L0 84 L70 40 L120 74 L190 22 L250 66 L320 34 L320 130Z"></path><path class="hill hill-2" d="M40 130 L120 70 L180 104 L250 56 L320 92 L320 130Z"></path><path class="hill hill-3" d="M150 130 L240 86 L320 108 L320 130Z"></path></svg></div>
+          <div class="card-body">
+            <div class="card-head">
+              <span class="card-badge" aria-hidden="true">Q</span>
+              <h3>QR Code Generator</h3>
+              <span class="project-links"><a href="https://github.com/Nikhilranjan141/QR_Code_Generator" target="_blank" rel="noopener noreferrer" data-stop="" class="u-line">Code</a></span>
+            </div>
+            <p class="project-tag-label">utility</p>
+            <p class="project-desc">A small web tool that generates a QR code from the text or link you enter.</p>
+          </div>
+          <div class="card-foot">
+            <ul class="project-tags" aria-label="Technologies used"><li style="--i:0" data-tag="JavaScript">JavaScript</li><li style="--i:1" data-tag="HTML5">HTML5</li><li style="--i:2" data-tag="CSS3">CSS3</li></ul>
+            <button type="button" class="card-more" aria-haspopup="dialog" aria-label="Quick view: QR Code Generator" data-stop="">Quick view →</button>
+          </div>
+        </article>
+<!-- GENERATED:projects:end -->
+      </div>
+      <div class="carousel-progress" id="carousel-progress" hidden>
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Project pages"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skills" id="skills">
+    <h2 class="section-heading">What I work with</h2>
+    <div class="skills-grid" id="skills-grid">
+<!-- GENERATED:skills:start -->
+      <div class="skill-card"><h3>Languages</h3><ul class="skill-items"><li data-skill="c++"><span class="skill-name">C++</span></li><li data-skill="javascript"><span class="skill-name">JavaScript</span></li><li data-skill="sql"><span class="skill-name">SQL</span></li></ul></div>
+      <div class="skill-card"><h3>Frontend</h3><ul class="skill-items"><li data-skill="react"><span class="skill-name">React</span></li><li data-skill="html5"><span class="skill-name">HTML5</span></li><li data-skill="css3"><span class="skill-name">CSS3</span></li><li data-skill="tailwind css"><span class="skill-name">Tailwind CSS</span></li></ul></div>
+      <div class="skill-card"><h3>Backend</h3><ul class="skill-items"><li data-skill="node.js"><span class="skill-name">Node.js</span></li><li data-skill="express"><span class="skill-name">Express</span></li><li data-skill="rest apis"><span class="skill-name">REST APIs</span></li><li data-skill="microservices"><span class="skill-name">Microservices</span></li><li data-skill="socket.io"><span class="skill-name">Socket.IO</span></li></ul></div>
+      <div class="skill-card"><h3>Database & Tools</h3><ul class="skill-items"><li data-skill="mongodb"><span class="skill-name">MongoDB</span></li><li data-skill="mysql"><span class="skill-name">MySQL</span></li><li data-skill="redis"><span class="skill-name">Redis</span></li><li data-skill="vercel"><span class="skill-name">Vercel</span></li><li data-skill="render"><span class="skill-name">Render</span></li><li data-skill="git"><span class="skill-name">Git</span></li><li data-skill="github"><span class="skill-name">GitHub</span></li><li data-skill="postman"><span class="skill-name">Postman</span></li></ul></div>
+      <div class="skill-card"><h3>Concepts</h3><ul class="skill-items"><li data-skill="data structures"><span class="skill-name">Data Structures</span></li><li data-skill="algorithms"><span class="skill-name">Algorithms</span></li><li data-skill="oops"><span class="skill-name">OOPs</span></li><li data-skill="dbms"><span class="skill-name">DBMS</span></li><li data-skill="genai"><span class="skill-name">GenAI</span></li></ul></div>
+<!-- GENERATED:skills:end -->
+    </div>
+  </section>
+
+
+  <section class="section experience" id="experience">
+    <div class="experience-heading-row">
+      <div><p class="section-eyebrow">How I build</p><h2 class="section-heading">Experience &amp; Education</h2></div>
+    </div>
+    <div class="experience-detail-grid">
+      <article class="experience-detail-card experience-detail-primary">
+        <p class="experience-card-kicker">Project experience</p>
+        <h3>Learning by building real systems</h3>
+        <p>My practical experience comes from designing, implementing, debugging, and iterating on projects. I focus on making the complete system work—not just the happy-path demo.</p>
+        <div class="experience-project-list">
+          <a href="#work"><span class="experience-project-index">01</span><span><strong>FlowLimiter</strong><small>Redis, rate limiting algorithms, React dashboard</small></span><span aria-hidden="true">↗</span></a>
+          <a href="projects/apivigil.html"><span class="experience-project-index">02</span><span><strong>ApiVigil</strong><small>Anomaly detection, RAG with Pinecone, alerting</small></span><span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="experience-detail-card experience-education-card">
+        <p class="experience-card-kicker">Education</p>
+        <span class="education-icon" aria-hidden="true">⌂</span>
+        <h3>B.Tech · CSE (Data Science)</h3>
+        <p>Oriental Institute of Science and Technology, Bhopal</p>
+        <span class="education-period">2023 – 2027 · CGPA 8.63/10</span>
+        <div class="education-focus"><strong>Current learning areas</strong><span>MERN development · GenAI · Data Structures &amp; Algorithms · OOPs · DBMS</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <h2 class="section-heading">FAQ</h2>
+    <div class="faq-list" id="faq-list">
+      <details class="faq-item">
+        <summary>Who is Nikhil Ranjan Kumar?</summary>
+        <p>A Computer Science &amp; Engineering undergrad (class of 2027) based in Bhopal, India, building full-stack apps with the MERN stack and, lately, RAG/GenAI pipelines.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What technologies does he use?</summary>
+        <p>C++, JavaScript and SQL; React, HTML5, CSS3 and Tailwind CSS; Node.js, Express, REST APIs, Microservices and Socket.IO; MongoDB, MySQL and Redis; Vercel, Render, Git, GitHub and Postman.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What projects has he built?</summary>
+        <p>DISHAA, Adarsh Gram, SecureFin, Lawyer Times, FlowLimiter, APIVigil, Resume Builder, ReachInbox, AI Co-Pilot, RakshakX, Virtual Assistant, GitHub Profile App, Quiz App, Flappy Bird and QR Code Generator.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is he open to internships or collaborations?</summary>
+        <p>Yes — the fastest way to reach him is email via the contact form below.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is he a full-stack developer?</summary>
+        <p>Yes — React on the frontend and Node.js, Express and MongoDB on the backend, as used in FlowLimiter.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What does he specialize in?</summary>
+        <p>Full-stack MERN applications and backend systems, combined with GenAI features such as RAG pipelines.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="contact-card">
+      <svg class="contact-art" viewBox="0 0 520 300" preserveAspectRatio="xMinYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="contactFade" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0.55" stop-color="#274433" stop-opacity="0"></stop>
+            <stop offset="1" stop-color="#274433"></stop>
+          </linearGradient>
+        </defs>
+        <circle cx="150" cy="190" r="62" fill="#F0A978"></circle>
+        <path d="M0 300 L0 210 L80 140 L150 205 L230 165 L320 250 L400 215 L470 300Z" fill="#3F6B4D"></path>
+        <path d="M0 300 L0 245 L60 205 L130 250 L220 215 L310 300Z" fill="#2E5340"></path>
+        <g fill="#1C3426"><path d="M16 300 L32 214 L48 300Z"></path><path d="M44 300 L62 228 L80 300Z"></path><path d="M0 300 L12 246 L26 300Z"></path><path d="M262 300 L278 250 L294 300Z"></path></g>
+        <rect width="520" height="300" fill="url(#contactFade)"></rect>
+      </svg>
+
+      <div class="contact-inner">
+        <div class="contact-text">
+          <h2 class="section-heading contact-heading">Let's build something</h2>
+          <p class="contact-lead">
+            Open to internships and collaborations. The fastest way to reach me
+            is email — the form below just routes there.
+          </p>
+          <div class="contact-links" id="contact-links">
+            <a href="https://github.com/Nikhilranjan141" target="_blank" rel="noopener noreferrer" class="icon-link u-line" data-tooltip="View GitHub">
+              <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span class="link-label">GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" method="post">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">Recipient's email</label>
+            <input type="email" id="email" name="email" required autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-cream submit-btn magnetic">
+            <span class="link-label">Send message</span>
+          </button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Handwritten HTML, CSS, and JS — no framework. Last touched <span id="footer-date">December 2026</span>.</p>
+    <p class="footer-kbd">Press <kbd>↓</kbd> / <kbd>↑</kbd> to move between sections.</p>
+  </footer>
+
+</main>
+
+<div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal" data-lenis-prevent>
+    <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+    <div class="modal-preview" id="modal-preview" aria-hidden="true"></div>
+    <p class="modal-tag" id="modal-tag"></p>
+    <h3 id="modal-title"></h3>
+    <p class="modal-desc" id="modal-detail"></p>
+    <ul class="modal-highlights" id="modal-highlights"></ul>
+    <div class="modal-tags" id="modal-stack"></div>
+    <div class="modal-links" id="modal-links"></div>
+  </div>
+</div>
+
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+</body>
+</html>
